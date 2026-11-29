@@ -3,7 +3,7 @@
 > **A Complete Machine Learning Web Application for Hourly Urban Bike-Sharing Demand Forecasting**  
 > *Built with Python, Scikit-Learn, Streamlit, and Seaborn*
 
-[Project report and team details](PROJECT_REPORT.md)
+[Project report and team details (PDF)](PROJECT_REPORT.pdf)
 
 ---
 
