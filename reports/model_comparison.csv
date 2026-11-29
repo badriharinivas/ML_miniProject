@@ -1,0 +1,4 @@
+mae,rmse,rmsle,training_time_sec,model_name
+45.2629,70.5965,0.3288,4.623,HistGradientBoosting
+53.3659,82.756,0.3824,1.984,Random Forest
+78.0561,112.2483,0.6526,0.041,Linear Regression

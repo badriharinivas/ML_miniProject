@@ -1,0 +1,23 @@
+[
+    {
+        "mae": 78.0561,
+        "rmse": 112.2483,
+        "rmsle": 0.6526,
+        "training_time_sec": 0.041,
+        "model_name": "Linear Regression"
+    },
+    {
+        "mae": 53.3659,
+        "rmse": 82.756,
+        "rmsle": 0.3824,
+        "training_time_sec": 1.984,
+        "model_name": "Random Forest"
+    },
+    {
+        "mae": 45.2629,
+        "rmse": 70.5965,
+        "rmsle": 0.3288,
+        "training_time_sec": 4.623,
+        "model_name": "HistGradientBoosting"
+    }
+]
